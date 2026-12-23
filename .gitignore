@@ -1,0 +1,18 @@
+# Build artifacts
+/build/
+/ricectl
+*.o
+*.a
+*.so
+
+# Editor files
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.log
+
+# Local configuration
+.env
